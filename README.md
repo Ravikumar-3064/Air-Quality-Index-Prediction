@@ -1,4 +1,4 @@
-🌍💨 Air Quality Index (AQI) Prediction using Machine Learning 🤖📊
+                                          🌍💨 Air Quality Index (AQI) Prediction using Machine Learning 🤖📊
 
 ✨ This project focuses on predicting Air Quality Index (AQI) using Machine Learning models. By analyzing environmental data such as pollutants (PM2.5, PM10, NO₂, SO₂, CO, O₃) and meteorological factors (temperature 🌡️, humidity 💧, wind 🌬️), the model helps estimate AQI levels to understand and forecast air quality conditions.
 
@@ -37,4 +37,49 @@ The aim is to predict air quality levels to support:
 🔮 Forecasting AQI for better planning
 
 🛡️ Assisting government & NGOs in decision-making
+
+
+                                       RELAVENT PROJECT TAGS 
+
+
+🤖 Machine Learning Tags
+
+- machine-learning
+
+- ml-project
+
+- regression
+
+- forecasting
+
+- time-series-analysis
+
+- supervised-learning
+
+🛠️ Tech & Tools Tags
+
+- python
+
+- scikit-learn
+
+- pandas
+
+- numpy
+
+- matplotlib
+
+- seaborn
+
+jupyter-notebook
+
+📊 Data Science Tags
+
+- data-science
+
+- data-visualization
+
+- data-analysis
+
+eda (Exploratory Data Analysis) 
+- predictive-modeling
 
